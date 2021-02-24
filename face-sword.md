@@ -1,6 +1,6 @@
 ![face sword](https://i.imgur.com/WcpgZJM.png)
 
 # stats
-* material: face
+* material: [face](https://github.com/OrangeSniper/FaceCraft/wiki/Materials)
 * damage: 6
 * attack speed: 1.6
